@@ -42,7 +42,7 @@
 
 
 ## Дополнительная информация
-Сборка осуществлялась на [Ubuntu 20.04.4 LTS](https://old-releases.ubuntu.com/releases/20.04/ubuntu-20.04.4-desktop-amd64.iso)
+Сборка осуществлялась на [Ubuntu 22.04.5 LTS](https://releases.ubuntu.com/jammy/ubuntu-22.04.5-desktop-amd64.iso)
 <br/>
 (во время работы скрипта желательно отключить функцию **Blank Screen**: `Settings -> Power -> Blank Screen -> Never`)
 
